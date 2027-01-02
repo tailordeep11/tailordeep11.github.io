@@ -356,7 +356,7 @@ const projects=[
  ["Client sales CRM","Set up around the way they already sold.","Zoho CRM, Blueprints, Analytics"],
  ["Token Management System","No more tokens by hand. Each one is created automatically, with time and name.","Freelance, 2025"],
  ["QR Ordering Website","Scan the code on the table and order. The cafe sees it live and prints the GST bill.","Firebase, JavaScript, 2026","https://surtea.netlify.app"],
- ["Anshika Gupta Portfolio","A portfolio site for a fashion designer, with moving fabric on the first screen.","HTML, CSS, JavaScript, WebGL, 2026","https://anshika-gupta-mocha.vercel.app"]
+ ["Anshika Gupta Portfolio","A portfolio site for a fashion designer, with moving fabric on the first screen.","HTML, CSS, JavaScript, WebGL, 2026","https://anshika-gupta-fashion.vercel.app"]
 ];
 $("net").innerHTML=`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${parts.slice(1).map(p=>`<line x1="50" y1="50" x2="${p[1]}" y2="${p[2]}"/>`).join("")}</svg>`+parts.map((p,i)=>`<button type="button" class="${i?"":"hub"}" style="left:${p[1]}%;top:${p[2]}%">${p[0]}</button>`).join("");
 const nodes=[...$("net").querySelectorAll("button")], lines=[...$("net").querySelectorAll("line")];
