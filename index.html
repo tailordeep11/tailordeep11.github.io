@@ -203,6 +203,7 @@ nav .brand{display:flex;align-items:center;gap:12px;min-height:40px;text-decorat
 .tiles article{position:relative;overflow:hidden;isolation:isolate}
 .tiles article::before{content:"";position:absolute;inset:0;background:var(--blue);transform:scaleX(0);transform-origin:0 50%;transition:transform .35s ease-out;z-index:-1}
 .tiles article:hover{background:#fff}.tiles article:hover::before{transform:none}
+.tiles .go-site::after{content:"";position:absolute;inset:0;border-radius:8px}.tiles .go-site:focus-visible{outline:0}.tiles .go-site:focus-visible::after{outline:3px solid var(--blue);outline-offset:-3px}
 .cards article:hover,.demo:hover{border-color:#8fa6c4;box-shadow:0 10px 24px #14233a1f}
 .cards summary::after{content:"";width:8px;height:8px;margin-left:10px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
 .cards details[open] summary::after{transform:translateY(2px) rotate(225deg)}
@@ -389,7 +390,7 @@ if(!calm){
 }
 
 $("jobs").innerHTML=jobs.map(([w,c,t,d,u,p])=>`<article><p class="when">${w}</p><p class="co">${c}</p><p class="org">${t}</p><p class="big">${d}</p><p class="stack">${u}</p><details><summary>What I did there</summary><ul class="pts">${li(p)}</ul></details></article>`).join("");
-$("pj").innerHTML=projects.map(([t,d,u,l])=>`<article><h3>${t}</h3><p>${d}</p><p class="use">${u}</p>${l?`<p class="use" style="margin:0;padding-top:4px"><a class="txt" style="color:inherit;display:inline-block;padding:6px 0" href="${l}" target="_blank" rel="noopener" aria-label="Visit ${t}">Visit site</a></p>`:""}</article>`).join("");
+$("pj").innerHTML=projects.map(([t,d,u,l])=>`<article><h3>${t}</h3><p>${d}</p><p class="use">${u}</p>${l?`<p class="use" style="margin:0;padding-top:4px"><a class="txt go-site" style="color:inherit;display:inline-block;padding:6px 0" href="${l}" target="_blank" rel="noopener" aria-label="Visit ${t}">Visit site</a></p>`:""}</article>`).join("");
 
 const stages=["Enquiry","Site visit","Booked","KYC","Closed"];
 const steps=[
